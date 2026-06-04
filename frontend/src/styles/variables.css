@@ -1,0 +1,30 @@
+:root {
+  /* Colors */
+  --bg-main: #FAFAF8;
+  --bg-sidebar: #F5F7F2;
+  --bg-card: #FFFFFF;
+
+  --primary-green: #8BBF8A;
+  --hover-green: #DDEFD8;
+
+  --text-primary: #1E293B;
+  --text-secondary: #64748B;
+
+  --border-color: #E5E7EB;
+
+  /* Radius */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.06);
+
+  /* Layout */
+  --sidebar-width: 260px;
+  --topbar-height: 72px;
+
+  /* Transition */
+  --transition: 0.25s ease;
+}
